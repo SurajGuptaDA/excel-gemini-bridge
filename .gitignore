@@ -1,0 +1,4 @@
+excel-gemini-bridge-env/
+.env
+__pycache__/
+/addin/node_modules/

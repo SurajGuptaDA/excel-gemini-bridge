@@ -1,0 +1,15 @@
+{
+  "name": "excel-gemini-addin",
+  "private": true,
+  "scripts": {
+    "dev": "vite --port 3000"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.0",
+    "vite": "^6.0.0"
+  }
+}
